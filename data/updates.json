@@ -1,4 +1,37 @@
 {
-  "generatedAt": null,
-  "items": []
+  "generatedAt": "2026-11-01T12:00:00+03:00",
+  "items": [
+    {
+      "id": "innopolis-open-reg-qual2",
+      "olympiad": "Innopolis Open",
+      "stage": "Регистрация на II отборочный",
+      "kind": "new_stage",
+      "date": "19.10.2026 – 18.11.2026",
+      "registration": "ОТКРЫТА",
+      "registrationDates": "19.10.2026, 10:00 МСК – 18.11.2026, 12:00 МСК",
+      "summary": "На сайте указано окно регистрации на II отборочный тур (21.11 пробный, 22.11 основной)",
+      "sourceUrl": "https://dovuz.innopolis.university/innopolis-open/informatics",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "id": "kfu-qual-registration",
+      "olympiad": "Межрегиональные предметные олимпиады КФУ (информатика)",
+      "stage": "Отборочный",
+      "kind": "update",
+      "registrationDates": "06.10.2026 – 23.11.2026, 23:59 МСК",
+      "summary": "Регистрация на отборочный этап идёт с 06.10 до 23.11.2026",
+      "sourceUrl": "https://malun.kpfu.ru/priem-v-universitet/otborochnyy-etap",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "id": "kfu-final-registration",
+      "olympiad": "Межрегиональные предметные олимпиады КФУ (информатика)",
+      "stage": "Заключительный",
+      "kind": "update",
+      "registrationDates": "25.12.2026 – 30.12.2026, 23:59 МСК",
+      "summary": "Регистрация на заключительный этап (выбор класса и города) 25–30.12.2026",
+      "sourceUrl": "https://malun.kpfu.ru/priem-v-universitet/otborochnyy-etap",
+      "checkedAt": "2026-11-01"
+    }
+  ]
 }
