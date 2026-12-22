@@ -1,37 +1,75 @@
 {
-  "generatedAt": "2026-11-01T12:00:00+03:00",
+  "generatedAt": "2026-12-22T23:32:37+05:00",
   "items": [
     {
-      "id": "innopolis-open-reg-qual2",
-      "olympiad": "Innopolis Open",
-      "stage": "Регистрация на II отборочный",
-      "kind": "new_stage",
-      "date": "19.10.2026 – 18.11.2026",
-      "registration": "ОТКРЫТА",
-      "registrationDates": "19.10.2026, 10:00 МСК – 18.11.2026, 12:00 МСК",
-      "summary": "На сайте указано окно регистрации на II отборочный тур (21.11 пробный, 22.11 основной)",
-      "sourceUrl": "https://dovuz.innopolis.university/innopolis-open/informatics",
-      "checkedAt": "2026-11-01"
-    },
-    {
-      "id": "kfu-qual-registration",
-      "olympiad": "Межрегиональные предметные олимпиады КФУ (информатика)",
-      "stage": "Отборочный",
-      "kind": "update",
-      "registrationDates": "06.10.2026 – 23.11.2026, 23:59 МСК",
-      "summary": "Регистрация на отборочный этап идёт с 06.10 до 23.11.2026",
-      "sourceUrl": "https://malun.kpfu.ru/priem-v-universitet/otborochnyy-etap",
-      "checkedAt": "2026-11-01"
-    },
-    {
-      "id": "kfu-final-registration",
+      "id": "kfu-final-date",
       "olympiad": "Межрегиональные предметные олимпиады КФУ (информатика)",
       "stage": "Заключительный",
       "kind": "update",
-      "registrationDates": "25.12.2026 – 30.12.2026, 23:59 МСК",
-      "summary": "Регистрация на заключительный этап (выбор класса и города) 25–30.12.2026",
-      "sourceUrl": "https://malun.kpfu.ru/priem-v-universitet/otborochnyy-etap",
-      "checkedAt": "2026-11-01"
+      "date": "30.01.2027, 09:00 МСК",
+      "registrationDates": "25.12.2026 – 30.12.2026, 23:59",
+      "summary": "Финал по информатике 30 января в 09:00 МСК. Запись 25–30 декабря до 23:59 только с компьютера или ноутбука, часовой пояс срока записи не указан.",
+      "sourceUrl": "https://malun.kpfu.ru/mpoot",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "vuzakadem-final-registration",
+      "olympiad": "Вузовско-академическая олимпиада по информатике",
+      "stage": "Заключительный",
+      "kind": "update",
+      "registrationDates": "25.12.2026 – 30.12.2026",
+      "summary": "УрФУ указывает 25–30 декабря для выбора площадки и загрузки документов. Проверь личный кабинет уже сейчас.",
+      "sourceUrl": "https://dovuz.urfu.ru/olymps/vuzakadem/",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "innopolis-open-qual2-results",
+      "olympiad": "Innopolis Open",
+      "stage": "II отборочный",
+      "kind": "info",
+      "summary": "Опубликована ссылка на итоги II тура. Проходные баллы для 10–11 классов — 207 с первого тура или 279 со второго.",
+      "sourceUrl": "https://dovuz.innopolis.university/innopolis-open/informatics",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "vsesib-final-registration",
+      "olympiad": "Всесибирская",
+      "stage": "Заключительный",
+      "kind": "update",
+      "registration": "ОТКРОЕТСЯ 01.02.2027",
+      "registrationDates": "01.02.2027, 10:00 МСК – 19.02.2027, 07:00 МСК",
+      "summary": "Запись на финал с 1 февраля 10:00 до 19 февраля 07:00 МСК (14:00 и 11:00 по Новосибирску).",
+      "sourceUrl": "https://sesc.nsu.ru/olymp-vsesib/sections/informatics/",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "gazprom-final-date",
+      "olympiad": "Газпром",
+      "stage": "Заключительный",
+      "kind": "update",
+      "date": "20.02.2027",
+      "summary": "СПбПУ подтвердил финал по ИКТ 20 февраля. На площадке СПбПУ начало в 10:00, время своей площадки уточни отдельно.",
+      "sourceUrl": "https://school.spbstu.ru/olympiads/otraslevaya_olimpiada_shkolnikov_gazprom/",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "hse-final-draft",
+      "olympiad": "Высшая проба",
+      "stage": "Заключительный",
+      "kind": "info",
+      "summary": "В проекте расписания финал по информатике 15 февраля с 12:00 до 16:00 МСК. Дата предварительная.",
+      "sourceUrl": "https://olymp.hse.ru/mmo/timetable2",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "mosh-69-qual1-closed",
+      "olympiad": "МОШ",
+      "stage": "I отборочный (6–9)",
+      "kind": "update",
+      "registration": "ЗАКРЫТА",
+      "summary": "Первый тур для 6–9 классов прошёл 19 декабря. Запись на этот тур завершена.",
+      "sourceUrl": "https://mos-inf.olimpiada.ru/news/178",
+      "checkedAt": "2026-12-22"
     }
   ]
 }
