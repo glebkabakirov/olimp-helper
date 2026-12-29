@@ -1,43 +1,101 @@
 {
-  "generatedAt": "2026-12-26T06:02:19+05:00",
+  "generatedAt": "2026-12-29T06:04:07+05:00",
   "items": [
     {
       "id": "shag-v-budushchee-final-date",
       "olympiad": "Шаг в будущее",
       "stage": "Заключительный",
       "kind": "update",
-      "date": "07.03.2027 (8–10); 08.03.2027 (11)",
-      "summary": "Официальный график указывает финал по информатике 7 марта для 8–10 классов и 8 марта для 11 класса.",
-      "sourceUrl": "https://olymp.bmstu.ru/ru/calendar",
-      "checkedAt": "2026-12-26"
+      "date": "22.03.2027 (8–10); 08.03.2027 (11)",
+      "summary": "Официальное расписание уточняет финал по информатике: 22 марта для 8–10 классов и 8 марта для 11 класса, начало в 10:00 МСК.",
+      "sourceUrl": "https://olymp.bmstu.ru/ru/uchastnikam-zaklyuchitelnogo-etapa",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "rosatom-second-wave",
+      "olympiad": "Росатом",
+      "stage": "Отборочный",
+      "kind": "update",
+      "date": "28.12.2026 – 13.01.2027, 23:59 МСК",
+      "registration": "ОТКРЫТА",
+      "registrationDates": "28.12.2026 – 13.01.2027, 23:59 МСК",
+      "summary": "Открыта вторая волна дистанционного отбора: решения принимаются до 13 января 2027 года, 23:59 МСК.",
+      "sourceUrl": "https://olymp.mephi.ru/rosatom_it",
+      "checkedAt": "2026-12-29"
     },
     {
       "id": "rosatom-qual-results",
       "olympiad": "Росатом",
       "stage": "Отборочный",
       "kind": "info",
-      "summary": "Опубликованы результаты отбора: для выхода в финал участникам 9–11 классов требовалось не менее 220 баллов; статус допуска доступен в личном кабинете.",
+      "summary": "Баллы и сведения о допуске к финалу по первой волне уже доступны в личном кабинете; для 9–11 классов нужен результат не менее 220 баллов.",
       "sourceUrl": "https://olymp.mephi.ru/rosatom_it",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-29"
     },
     {
-      "id": "lomonosov-qual-preliminary-results",
+      "id": "lomonosov-qual-results",
       "olympiad": "Ломоносов",
       "stage": "Отборочный",
       "kind": "info",
-      "summary": "Опубликованы предварительные результаты отборочного этапа по информатике.",
-      "sourceUrl": "https://olymp.msu.ru/rus/event/11010/page/5381",
-      "checkedAt": "2026-12-26"
+      "summary": "На портале опубликованы результаты отбора по информатике, включая списки победителей и призёров.",
+      "sourceUrl": "https://olymp.msu.ru/rus/event/11010/page/5379",
+      "checkedAt": "2026-12-29"
     },
     {
-      "id": "izumrud-final-registration-deadline",
-      "olympiad": "Изумруд",
+      "id": "granit-nauki-qual-results-date",
+      "olympiad": "Гранит науки",
+      "stage": "Отборочный",
+      "kind": "info",
+      "summary": "Организатор объявил публикацию результатов отборочного этапа 15 января 2027 года в разделе участников очного тура.",
+      "sourceUrl": "https://ogn.spmi.ru/anonsi",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "spbgu-final-results-schedule",
+      "olympiad": "Олимпиада СПбГУ",
+      "stage": "Заключительный",
+      "kind": "info",
+      "summary": "На официальном сайте опубликован календарь после финала: предварительные результаты 22 марта, показ работ 26–27 марта, итоговые результаты 5 апреля 2027 года.",
+      "sourceUrl": "https://sch-olymp.spbu.ru/",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "vsesib-qual-results",
+      "olympiad": "Всесибирская",
+      "stage": "Отборочный",
+      "kind": "info",
+      "summary": "Опубликованы итоги отборочного этапа по информатике, математике и физике.",
+      "sourceUrl": "https://olimpiada.ru/activity/316/news",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "gazprom-final-date",
+      "olympiad": "Газпром",
       "stage": "Заключительный",
       "kind": "update",
-      "registrationDates": "20.01.2027 – 24.01.2027, 23:59 ЕКБ (21:59 МСК)",
-      "summary": "Выбор города и загрузка документов завершатся 24 января в 23:59 по Екатеринбургу.",
-      "sourceUrl": "https://dovuz.urfu.ru/olymps/izumrud/final-stage",
-      "checkedAt": "2026-12-26"
+      "date": "20.02.2027, 10:00 МСК",
+      "summary": "Соорганизатор СПбПУ подтвердил финал по информационно-коммуникационным технологиям 20 февраля 2027 года, начало в 10:00.",
+      "sourceUrl": "https://school.spbstu.ru/olympiads/otraslevaya_olimpiada_shkolnikov_gazprom/",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "hse-final-date",
+      "olympiad": "Высшая проба",
+      "stage": "Заключительный",
+      "kind": "update",
+      "date": "15.02.2027, 12:00–16:00 МСК",
+      "summary": "В проекте расписания финал по информатике назначен на 15 февраля 2027 года с 12:00 до 16:00 МСК; расписание предварительное.",
+      "sourceUrl": "https://olymp.hse.ru/mmo/timetable2",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "hse-qual-criteria",
+      "olympiad": "Высшая проба",
+      "stage": "Отборочный (II тур)",
+      "kind": "info",
+      "summary": "Опубликованы критерии 2 тура: для 9–10 классов победитель от 220 баллов и призёр от 120, для 11 класса победитель от 300 и призёр от 120.",
+      "sourceUrl": "https://olymp.hse.ru/mmo/criteria",
+      "checkedAt": "2026-12-29"
     },
     {
       "id": "itmo-open-qual-registration",
@@ -45,50 +103,9 @@
       "stage": "Отборочный",
       "kind": "update",
       "registration": "ОТКРЫТА",
-      "summary": "Для участия достаточно зарегистрироваться на сайте ИТМО; отдельная запись на олимпиаду не требуется, доступ откроется в даты отбора.",
+      "summary": "Официальная страница подтверждает, что для участия нужна регистрация на сайте ИТМО, отдельная запись на саму олимпиаду не требуется.",
       "sourceUrl": "https://olymp.itmo.ru/p/inf2027/6397",
-      "checkedAt": "2026-12-26"
-    },
-    {
-      "id": "verchenko-qual-date-registration",
-      "olympiad": "Олимпиада им. И. Я. Верченко",
-      "stage": "Отборочный",
-      "kind": "update",
-      "date": "09.11.2026 – 08.02.2027",
-      "registration": "ОТКРЫТА",
-      "summary": "Официальная профильная страница подтверждает доступ к отбору до 8 февраля и действующую регистрацию через личный кабинет.",
-      "sourceUrl": "https://ikb.mtuci.ru/",
-      "checkedAt": "2026-12-26"
-    },
-    {
-      "id": "vsesib-final-registration",
-      "olympiad": "Всесибирская",
-      "stage": "Заключительный",
-      "kind": "update",
-      "registration": "ОТКРОЕТСЯ 01.02.2027",
-      "registrationDates": "01.02.2027, 10:00 МСК – 19.02.2027, 07:00 МСК",
-      "summary": "Запись на финал с 1 февраля 10:00 до 19 февраля 07:00 МСК (14:00 и 11:00 по Новосибирску).",
-      "sourceUrl": "https://sesc.nsu.ru/olymp-vsesib/sections/informatics/",
-      "checkedAt": "2026-12-22"
-    },
-    {
-      "id": "gazprom-final-date",
-      "olympiad": "Газпром",
-      "stage": "Заключительный",
-      "kind": "update",
-      "date": "20.02.2027",
-      "summary": "СПбПУ подтвердил финал по ИКТ 20 февраля; начало на площадке СПбПУ в 10:00.",
-      "sourceUrl": "https://school.spbstu.ru/olympiads/otraslevaya_olimpiada_shkolnikov_gazprom/",
-      "checkedAt": "2026-12-26"
-    },
-    {
-      "id": "hse-final-draft",
-      "olympiad": "Высшая проба",
-      "stage": "Заключительный",
-      "kind": "info",
-      "summary": "В проекте расписания финал по информатике назначен на 15 февраля с 12:00 до 16:00 МСК; дата пока предварительная.",
-      "sourceUrl": "https://olymp.hse.ru/mmo/timetable2",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-29"
     }
   ]
 }
